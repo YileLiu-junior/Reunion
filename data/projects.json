@@ -1,0 +1,29 @@
+{
+  "version": "1.0",
+  "projects": [
+    {
+      "id": "research",
+      "name": "论文研究",
+      "keywords": ["论文", "实验", "baseline", "dino"],
+      "color": "#4F46E5"
+    },
+    {
+      "id": "fitness",
+      "name": "锻炼健身",
+      "keywords": ["锻炼", "kg", "组", "健身"],
+      "color": "#10B981"
+    },
+    {
+      "id": "reading",
+      "name": "阅读学习",
+      "keywords": ["看书", "阅读", "书", "学习"],
+      "color": "#F59E0B"
+    },
+    {
+      "id": "career",
+      "name": "求职发展",
+      "keywords": ["简历", "面试", "投递", "实习"],
+      "color": "#EF4444"
+    }
+  ]
+}
